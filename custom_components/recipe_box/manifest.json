@@ -1,0 +1,13 @@
+{
+  "domain": "recipe_box",
+  "name": "Recipe Box",
+  "codeowners": ["@jn1ofmany81"],
+  "config_flow": true,
+  "dependencies": ["frontend", "http", "websocket_api"],
+  "documentation": "https://github.com/jn1ofmany81/ha-recipe-box",
+  "integration_type": "service",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/jn1ofmany81/ha-recipe-box/issues",
+  "single_config_entry": true,
+  "version": "0.1.0"
+}

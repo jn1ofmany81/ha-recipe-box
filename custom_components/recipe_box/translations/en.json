@@ -1,0 +1,10 @@
+{
+  "config": { "step": { "user": { "description": "Add Recipe Box?" } } },
+  "services": {
+    "import_keep": {
+      "name": "Import Google Keep",
+      "description": "Import Takeout files from the recipe_box_import folder.",
+      "fields": { "label": { "name": "Label", "description": "Only import notes with this label. Empty imports all." } }
+    }
+  }
+}
